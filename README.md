@@ -1,5 +1,7 @@
 # Kesinti ve Retry Fırtınası Simülatörü
 
+[![Verify](https://github.com/olcayto-akbudak/retry-storm-simulator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/olcayto-akbudak/retry-storm-simulator/actions/workflows/ci.yml)
+
 **Depo adı:** `retry-storm-simulator` · Python 3.12+ · bağımsız çalışır · dış paket gerekmez.
 
 Kesinti sırasında retry politikasının işçi kapasitesi ve toplam gecikme üzerindeki etkisini karşılaştırmak.
@@ -61,3 +63,8 @@ Kendi hesabınıza taşırken `olcayto-akbudak` alanını değiştirin. Hesap bi
 ## Depo yerleşimi
 
 GitHub sürümü dosyaları depo kökünde tutar; `app.py` alan motorunu ve CLI girişini içerir. `test_core.py` doğrudan bu modülü test eder. Belgeler ve örnek veriler aynı kökte yer alır.
+
+## İlgili çalışmalar
+
+- [Fatura gönderiminde toparlanma](https://github.com/olcayto-akbudak/invoice-outbox-recovery)
+- [API sözleşmesi analizi](https://github.com/olcayto-akbudak/api-contract-evolution)
